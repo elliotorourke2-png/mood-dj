@@ -1,0 +1,371 @@
+/* Main page style */
+/* i made the background dark with white text and lylac seconsary colour so the website looks cleana and minimlist*/
+body {
+  background-color: #111111;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Navigation */
+nav {
+  background-color: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #8e7cc3;
+}
+
+/* Main content spacing */
+main {
+  padding: 40px;
+}
+
+/* i put spaces between section so the website isnt crampt  */
+section {
+  margin-bottom: 60px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+
+p {
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Hero section */
+.hero {
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 24px;
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+
+.hero a {
+  display: inline-block;
+  background-color: #6f5aa5;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+.hero a:hover {
+  background-color: #8e7cc3;
+}
+
+/* Mood section */
+.mood-section {
+  text-align: center;
+}
+
+.mood-section h2 {
+  font-size: 40px;
+  margin-bottom: 25px;
+}
+
+.mood-section button {
+  background-color: #1f1f1f;
+  color: white;
+  border: 1px solid #6f5aa5;
+  padding: 12px 20px;
+  margin: 8px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.mood-section button:hover {
+  background-color: #6f5aa5;
+}
+
+
+/* Results section */
+.results-section h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.music-results {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.music-card {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+}
+
+.music-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background-color: #111111;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.music-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.music-card p {
+  margin: 0;
+}
+
+.music-card:hover {
+  border-color: #6f5aa5;
+}
+
+
+/* Video section */
+.video-section {
+  text-align: center;
+}
+
+.video-section h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.video-section p {
+  margin-bottom: 25px;
+}
+
+.video-section iframe {
+  width: 100%;
+  max-width: 800px;
+  height: 450px;
+  border: none;
+  border-radius: 8px;
+}
+
+
+@media (max-width: 768px) {
+  main {
+    padding: 20px;
+  }
+
+  .music-results {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 50px 10px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .mood-section h2,
+  .results-section h2,
+  .video-section h2 {
+    font-size: 30px;
+  }
+
+  .mood-section button {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .video-section iframe {
+    height: 250px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+}
+
+/* About page */
+.about-intro h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.about-intro p {
+  font-size: 22px;
+  max-width: 800px;
+}
+
+.about-content {
+  max-width: 900px;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  margin-top: 40px;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  font-size: 18px;
+}
+
+.about-highlights {
+  margin-top: 60px;
+}
+
+.about-highlights h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.highlight-box {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.highlight-box h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.highlight-box p {
+  margin: 0;
+}
+
+.about-button {
+  display: inline-block;
+  background-color: #6f5aa5;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.about-button:hover {
+  background-color: #8e7cc3;
+}
+
+/* Contact page */
+.contact-intro h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.contact-intro p {
+  font-size: 22px;
+  max-width: 800px;
+}
+
+.contact-form-section {
+  max-width: 700px;
+  margin-top: 40px;
+}
+
+.contact-form-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form-section label {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.contact-form-section input,
+.contact-form-section select,
+.contact-form-section textarea {
+  background-color: #1a1a1a;
+  color: white;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+.contact-form-section button {
+  background-color: #6f5aa5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form-section button:hover {
+  background-color: #8e7cc3;
+}
+
+.search-section {
+  margin-bottom: 60px;
+}
+
+.search-section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.search-section input {
+  background-color: #1a1a1a;
+  color: white;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  padding: 14px;
+  width: 300px;
+  max-width: 100%;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.search-section button {
+  background-color: #6f5aa5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 14px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.search-section button:hover {
+  background-color: #8e7cc3;
+}

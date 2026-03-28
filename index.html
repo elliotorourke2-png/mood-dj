@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- This helps the website work properly on phones and smaller screens-->
+  <meta name="description" content="Mood DJ helps users find music that matches how they feel.">
+  <!-- this gives search engines a description of the page which is key for  SEO-->
+  <title>Mood DJ | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+<nav>
+  <h2>Mood DJ</h2>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+  <!--Top hero section-->
+  <main>
+    <section class="hero">
+  <h1>Find Music for Your Mood</h1>
+  <p>Discover songs, artists and playlists that match how you feel.</p>
+  <a href="#moods">Explore Moods</a>
+</section>
+
+<section class="search-section">
+  <h2>Search for music</h2>
+  <input type="text" id="search-input" placeholder="Search for an artist or song">
+  <button id="search-button">Search</button>
+</section>
+
+<!-- Mood section -->
+<section id="moods" class="mood-section">
+  <h2>Choose Your Mood</h2>
+  <button>Happy</button>
+  <button>Sad</button>
+  <button>Chill</button>
+  <button>Focus</button>
+  <button>Party</button>
+</section>
+
+<!-- For different moods different search results will apear -->
+<section class="results-section">
+  <h2 id="results-title">Mood Picks</h2>
+<p id="results-text">Choose a mood to see music recommendations.</p>
+
+  <div class="music-results">
+ <div class="music-results">
+  <div class="music-card">
+    <img src="images/featured-message-in-a-bottle.jpeg" alt="Message in a Bottle cover">
+    <h3>Message in a Bottle</h3>
+    <p>The Police</p>
+  </div>
+
+  <div class="music-card">
+    <img src="images/featured-richies.jpeg" alt="Richies cover">
+    <h3>Richies</h3>
+    <p>Westside Gunn</p>
+  </div>
+
+  <div class="music-card">
+    <img src="images/featured-lights-out.jpeg" alt="Lights Out cover">
+    <h3>Lights Out</h3>
+    <p>Fred again..</p>
+  </div>
+</div>
+</section>
+
+<!-- Featured video section -->
+<!-- Featured video section -->
+<section class="video-section">
+  <h2>Featured Track</h2>
+  <p>Watch one of the featured music videos below.</p>
+
+  <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/hCKXOgHmWhQ"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</section>
+</section>
+  </main>
+  <footer>
+    <p>Web Design Elliot O'Rourke | Mood DJ | 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
